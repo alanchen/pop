@@ -31,7 +31,6 @@ let package = Package(
                 "pop/pop-ios-Info.plist",
                 "pop/pop-osx-Info.plist",
                 "pop/pop-tvos-Info.plist",
-                "pop/module.modulemap",
             ],
             sources: ["pop"],
             publicHeadersPath: "pop",
